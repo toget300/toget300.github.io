@@ -1,19 +1,41 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>待辦農場 支援</title>
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>待辦農場 Todo Farm</title>
 <style>
-:root{--bg:#F4FBEC;--ink:#4A3426;--muted:#8D7459;--accent:#3C8735;--accent2:#C46F17;color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16200F;--ink:#F3EBDD;--muted:#B8A88F;--accent:#8ED67F;--accent2:#F5B062;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#16200F;--ink:#F3EBDD;--muted:#B8A88F;--accent:#8ED67F;--accent2:#F5B062;color-scheme:dark}
-body{font-family:-apple-system,"PingFang TC","Noto Sans TC",sans-serif;max-width:720px;margin:0 auto;padding:32px 20px 60px;line-height:1.75;color:var(--ink);background:var(--bg)}
-h1{font-size:34px;color:var(--accent);margin:0 0 4px}h2{font-size:19px;margin-top:26px;color:var(--accent2)}a{color:var(--accent)}
-.muted{color:var(--muted)}
-</style></head><body>
-<h1>待辦農場</h1><p>把待辦事項變成農場裡的動物。準時完成，卡車把雞載走、你拿到點數；拖太久，雞就倒在草地上了。</p>
-<h2>常見問題</h2>
-<p><b>雞和豬有什麼不同？</b><br>雞是「待辦」：要在期限前點牠按「完成」，才會被卡車載走並拿到 10 點；過了期限沒完成，雞會倒下，1 天後長蒼蠅、3 天後發臭，要花 5 點清理。豬是「定時」：適合煮飯、洗衣這種只要等時間到的事，時間一到豬會自己走去池塘被鱷魚吃掉。</p>
-<p><b>怎麼刪除事項？</b><br>按住動物不放，把牠拖到池塘上再放開，鱷魚會把牠吃掉，事項就刪除了。也可以點動物，在詳細資料裡按「刪除」。</p>
-<p><b>為什麼沒有收到通知？</b><br>到 App 的「設定」按「開啟通知」，或到 iPhone 的「設定 &gt; 通知 &gt; 待辦農場」確認通知已開啟。事項到期、雞舍的任務雞出現、馬廄提醒時間到，都會發通知。</p>
-<p><b>雞舍和馬廄是什麼？</b><br>都在商店的「建築」分頁購買。雞舍每天固定時間會走出一隻任務雞，適合每天要做的打卡事項；馬廄可以設定最多 6 個每日提醒，時間到小馬會跳起來提醒你。</p>
-<p><b>點數有什麼用？</b><br>完成待辦就能拿點數，用來在商店買穀倉、果樹、風車等裝飾，或是有功能的建築，讓農場越來越熱鬧。點數只能靠完成事項取得，沒有任何付費項目。</p>
-<p><b>換手機時資料會保留嗎？</b><br>資料存在手機本機，換手機或刪除 App 後會重新開始。</p>
-<h2>聯絡我們</h2><p>問題回報或建議：<a href="mailto:toget300@gmail.com">toget300@gmail.com</a></p>
-<p><a href="privacy.html">隱私權政策</a></p></body></html>
+:root{--bg:#F4FBEC;--surface:#FFFDF7;--ink:#4A3426;--muted:#8D7459;--line:#E7D0A6;--accent:#3C8735;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#16200F;--surface:#212B19;--ink:#F3EBDD;--muted:#B8A88F;--line:#3A4730;--accent:#8ED67F;color-scheme:dark}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"PingFang TC","Noto Sans TC","Hiragino Sans","Apple SD Gothic Neo",system-ui,sans-serif;padding:16px 16px 32px}
+main{max-width:640px;margin:0 auto;background:var(--surface);border-radius:20px;padding:20px 22px;border:1px solid var(--line)}
+h1{font-size:1.3rem;margin:0 0 4px;color:var(--accent)}h2{font-size:1rem;margin:22px 0 4px}
+a{color:var(--accent)}.muted{color:var(--muted)}
+.langs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.langs a{font-size:.85rem;padding:2px 10px;border:1px solid var(--line);border-radius:999px;text-decoration:none;cursor:pointer}
+[data-l]{display:none}[data-l].on{display:block}
+</style>
+</head>
+<body>
+<main>
+<div class="langs"><a href="#zh-Hant" data-go="zh-Hant">繁體中文</a><a href="#en" data-go="en">English</a><a href="#zh-Hans" data-go="zh-Hans">简体中文</a><a href="#ja" data-go="ja">日本語</a><a href="#ko" data-go="ko">한국어</a></div>
+<div data-l="zh-Hant" data-app="待辦農場"><h1>待辦農場</h1><p>把待辦事項變成農場裡的動物。準時完成，卡車把雞載走、你拿到點數；拖太久，雞就倒在草地上了。</p><h2>常見問題</h2><p><b>雞和豬有什麼不同？</b><br>雞是「待辦」：要在期限前點牠按「完成」，才會被卡車載走並拿到 10 點；過了期限沒完成，雞會倒下，1 天後長蒼蠅、3 天後發臭，要花 5 點清理。豬是「定時」：適合煮飯、洗衣這種只要等時間到的事，時間一到豬會自己走去池塘被鱷魚吃掉。</p><p><b>怎麼刪除事項？</b><br>按住動物不放，把牠拖到池塘上再放開，鱷魚會把牠吃掉，事項就刪除了。也可以點動物，在詳細資料裡按「刪除」。</p><p><b>為什麼沒有收到通知？</b><br>到 App 的「設定」按「開啟通知」，或到 iPhone 的「設定 > 通知 > 待辦農場」確認通知已開啟。事項到期、雞舍的任務雞出現、馬廄提醒時間到，都會發通知。</p><p><b>雞舍和馬廄是什麼？</b><br>都在商店的「建築」分頁購買。雞舍每天固定時間會走出一隻任務雞，適合每天要做的打卡事項；馬廄可以設定最多 6 個每日提醒，時間到小馬會跳起來提醒你。</p><p><b>點數有什麼用？</b><br>完成待辦就能拿點數，用來在商店買穀倉、果樹、風車等裝飾，或是有功能的建築，讓農場越來越熱鬧。點數只能靠完成事項取得，沒有任何付費項目。</p><p><b>換手機時資料會保留嗎？</b><br>資料存在手機本機，換手機或刪除 App 後會重新開始。</p><h2>聯絡我們</h2><p>問題回報或建議：<a href="mailto:toget300@gmail.com">toget300@gmail.com</a></p><p><a href="privacy.html#zh-Hant">隱私權政策</a></p></div>
+<div data-l="en" data-app="Todo Farm"><h1>Todo Farm</h1><p>Turn your to-dos into farm animals. Finish on time and a truck carries the chicken away and you earn points; wait too long and the chicken collapses on the grass.</p><h2>FAQ</h2><p><b>What is the difference between chickens and pigs?</b><br>A chicken is a to-do: tap it and press "Done" before the deadline and a truck takes it away for 10 points. If you miss the deadline it collapses, gets flies after 1 day and smells after 3 days, and cleaning it up costs 5 points. A pig is a timer, good for things like cooking or laundry where you just wait; when time is up it walks to the pond and the crocodile eats it.</p><p><b>How do I delete a task?</b><br>Press and hold an animal, drag it onto the pond and let go; the crocodile eats it and the task is deleted. You can also tap the animal and press "Delete" in its details.</p><p><b>Why am I not getting notifications?</b><br>Press "Enable notifications" in the app's Settings, or check iPhone Settings > Notifications > Todo Farm. Notifications are sent when a task is due, when a daily chicken appears in the coop, and at stable reminder times.</p><p><b>What are the coop and the stable?</b><br>Both are bought in the Shop under "Buildings". The coop sends out one task chicken at a set time every day, good for daily check-ins. The stable lets you set up to 6 daily reminders; the pony jumps and you get a notification when time is up.</p><p><b>What are points for?</b><br>You earn points by finishing tasks and spend them in the Shop on barns, fruit trees, windmills and other decorations or functional buildings. Points can only be earned by finishing tasks; there are no purchases of any kind.</p><p><b>Is my data kept if I change phones?</b><br>Data is stored only on your phone. If you change phones or delete the app you will start over.</p><h2>Contact us</h2><p>Bug reports and suggestions: <a href="mailto:toget300@gmail.com">toget300@gmail.com</a></p><p><a href="privacy.html#en">Privacy Policy</a></p></div>
+<div data-l="zh-Hans" data-app="待办农场"><h1>待办农场</h1><p>把待办事项变成农场里的动物。准时完成，卡车把鸡载走、你拿到点数；拖太久，鸡就倒在草地上了。</p><h2>常见问题</h2><p><b>鸡和猪有什么不同？</b><br>鸡是“待办”：要在期限前点它按“完成”，才会被卡车载走并拿到 10 点；过了期限没完成，鸡会倒下，1 天后长苍蝇、3 天后发臭，要花 5 点清理。猪是“定时”：适合煮饭、洗衣这种只要等时间到的事，时间一到猪会自己走去池塘被鳄鱼吃掉。</p><p><b>怎么删除事项？</b><br>按住动物不放，把它拖到池塘上再放开，鳄鱼会把它吃掉，事项就删除了。也可以点动物，在详细资料里按“删除”。</p><p><b>为什么没有收到通知？</b><br>到 App 的“设定”按“开启通知”，或到 iPhone 的“设置 > 通知 > 待办农场”确认通知已开启。事项到期、鸡舍的任务鸡出现、马厩提醒时间到，都会发通知。</p><p><b>鸡舍和马厩是什么？</b><br>都在商店的“建筑”分页购买。鸡舍每天固定时间会走出一只任务鸡，适合每天要做的打卡事项；马厩可以设定最多 6 个每日提醒，时间到小马会跳起来提醒你。</p><p><b>点数有什么用？</b><br>完成待办就能拿点数，用来在商店买谷仓、果树、风车等装饰，或是有功能的建筑，让农场越来越热闹。点数只能靠完成事项取得，没有任何付费项目。</p><p><b>换手机时数据会保留吗？</b><br>数据只存在手机本机，换手机或删除 App 后会重新开始。</p><h2>联系我们</h2><p>问题反馈或建议：<a href="mailto:toget300@gmail.com">toget300@gmail.com</a></p><p><a href="privacy.html#zh-Hans">隐私政策</a></p></div>
+<div data-l="ja" data-app="やることファーム"><h1>やることファーム</h1><p>やることを農場の動物に変えるアプリです。期限内に終えるとトラックが鶏を運び、ポイントがもらえます。放っておくと鶏は草の上に倒れてしまいます。</p><h2>よくある質問</h2><p><b>鶏とブタの違いは？</b><br>鶏は「やること」です。期限前にタップして「完了」を押すとトラックが運んで 10 ポイントもらえます。期限を過ぎると倒れ、1 日後にハエがたかり、3 日後には臭いだし、片づけに 5 ポイントかかります。ブタは「タイマー」で、料理や洗濯のように時間が来るのを待つだけのことに向いています。時間になると池に歩いていき、ワニに食べられます。</p><p><b>やることを削除するには？</b><br>動物を長押しして池までドラッグし、離します。ワニが食べて削除されます。動物をタップして詳細画面の「削除」でも消せます。</p><p><b>通知が届かないのですが？</b><br>アプリの「設定」で「通知をオンにする」を押すか、iPhone の「設定 > 通知 > やることファーム」で通知がオンか確認してください。期限、鶏小屋の鶏の登場、うまやのリマインダー時刻に通知が届きます。</p><p><b>鶏小屋とうまやとは？</b><br>どちらもショップの「建物」で購入します。鶏小屋は毎日決まった時間に 1 羽のタスク鶏が出てきて、毎日のチェックに便利です。うまやでは毎日のリマインダーを最大 6 件設定でき、時間になると子馬が跳ねて通知が届きます。</p><p><b>ポイントは何に使えますか？</b><br>やることを終えるとポイントがもらえ、ショップで納屋・果樹・風車などの飾りや機能のある建物を買えます。ポイントはやることを終えることでしか手に入らず、課金はありません。</p><p><b>機種変更してもデータは残りますか？</b><br>データは端末内にのみ保存されます。機種変更やアプリの削除をすると最初からになります。</p><h2>お問い合わせ</h2><p>不具合のご報告・ご要望：<a href="mailto:toget300@gmail.com">toget300@gmail.com</a></p><p><a href="privacy.html#ja">プライバシーポリシー</a></p></div>
+<div data-l="ko" data-app="할 일 농장"><h1>할 일 농장</h1><p>할 일을 농장의 동물로 바꿔 주는 앱입니다. 제때 끝내면 트럭이 닭을 싣고 가고 포인트를 받습니다. 너무 미루면 닭이 풀밭에 쓰러집니다.</p><h2>자주 묻는 질문</h2><p><b>닭과 돼지는 무엇이 다른가요?</b><br>닭은 "할 일"입니다. 마감 전에 눌러 "완료"를 누르면 트럭이 싣고 가며 10포인트를 받습니다. 마감이 지나면 쓰러지고 1일 뒤 파리가 꼬이고 3일 뒤 냄새가 나며, 치우는 데 5포인트가 듭니다. 돼지는 "예약"으로, 요리나 빨래처럼 시간이 되기만 기다리는 일에 알맞습니다. 시간이 되면 스스로 연못으로 걸어가 악어에게 먹힙니다.</p><p><b>할 일을 삭제하려면?</b><br>동물을 길게 눌러 연못 위로 끌어다 놓으면 악어가 먹고 할 일이 삭제됩니다. 동물을 눌러 상세 화면에서 "삭제"를 눌러도 됩니다.</p><p><b>알림이 오지 않아요.</b><br>앱의 "설정"에서 "알림 켜기"를 누르거나 iPhone의 "설정 > 알림 > 할 일 농장"에서 알림이 켜져 있는지 확인하세요. 마감, 닭장의 닭 등장, 마구간 알림 시각에 알림이 옵니다.</p><p><b>닭장과 마구간은 무엇인가요?</b><br>둘 다 상점의 "건물" 탭에서 구매합니다. 닭장은 매일 정해진 시각에 임무 닭 한 마리가 나와 매일 하는 체크에 알맞고, 마구간은 매일 알림을 최대 6개 설정할 수 있으며 시간이 되면 망아지가 뛰어올라 알려 줍니다.</p><p><b>포인트는 어디에 쓰나요?</b><br>할 일을 끝내면 포인트를 받고, 상점에서 헛간, 과일나무, 풍차 같은 장식이나 기능이 있는 건물을 살 수 있습니다. 포인트는 할 일을 끝내야만 얻을 수 있으며 결제 항목은 없습니다.</p><p><b>휴대폰을 바꾸면 데이터가 남나요?</b><br>데이터는 휴대폰 안에만 저장됩니다. 휴대폰을 바꾸거나 앱을 삭제하면 처음부터 다시 시작합니다.</p><h2>문의</h2><p>오류 신고 및 건의: <a href="mailto:toget300@gmail.com">toget300@gmail.com</a></p><p><a href="privacy.html#ko">개인정보 처리방침</a></p></div>
+
+</main>
+<script>
+(function(){var L=['zh-Hant', 'en', 'zh-Hans', 'ja', 'ko'],m={'zh-tw':'zh-Hant','zh-hk':'zh-Hant','zh-mo':'zh-Hant','zh-hant':'zh-Hant','zh-cn':'zh-Hans','zh-sg':'zh-Hans','zh-hans':'zh-Hans','zh':'zh-Hans','ja':'ja','ko':'ko','en':'en'};
+function pick(){var q=(location.hash||'').slice(1);if(L.indexOf(q)>=0)return q;
+try{var s=localStorage.getItem('tf_docs_lang');if(L.indexOf(s)>=0)return s}catch(e){}
+var n=((navigator.languages&&navigator.languages[0])||navigator.language||'zh-TW').toLowerCase();
+return m[n]||m[n.split('-').slice(0,2).join('-')]||m[n.split('-')[0]]||'en'}
+function show(l){document.documentElement.lang=l;var e=document.querySelectorAll('[data-l]');for(var i=0;i<e.length;i++)e[i].classList.toggle('on',e[i].getAttribute('data-l')===l);
+var d=document.querySelector('main [data-l="'+l+'"]');document.title=d.querySelector('h1').textContent+' | '+d.getAttribute('data-app');
+try{localStorage.setItem('tf_docs_lang',l)}catch(e){}}
+var a=document.querySelectorAll('.langs a');for(var i=0;i<a.length;i++)a[i].addEventListener('click',function(ev){ev.preventDefault();show(this.getAttribute('data-go'))});
+show(pick())})();
+</script>
+</body>
+</html>
