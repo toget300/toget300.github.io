@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["MD2PA3D9C5.tw.speedcam.app"],
+        "components": [{ "/": "/speedcam-docs/join.html*", "comment": "Shotgun 邀請連結" }]
+      }
+    ]
+  }
+}
