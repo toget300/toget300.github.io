@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "tw.speedcam.app",
+      "sha256_cert_fingerprints": ["BA:96:8A:92:17:81:C7:14:F0:AA:B9:5C:2E:B7:B1:5C:40:92:1A:68:3A:7B:BA:BF:F3:B8:24:57:6D:D0:57:6E"]
+    }
+  }
+]
